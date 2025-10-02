@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Escolha seu Produto</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #2c003e, #0f2027, #203a43, #2c5364);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    .card {
+      max-width: 500px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 30px 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+      animation: fadeIn 1.5s ease;
+    }
+    @keyframes fadeIn {
+      from {opacity:0; transform: translateY(20px);}
+      to {opacity:1; transform: translateY(0);}
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+    p {
+      color: #eee;
+      font-size: 15px;
+      margin-bottom: 25px;
+    }
+    .btn {
+      display: block;
+      margin: 18px auto;
+      padding: 16px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      max-width: 360px;
+      transition: all 0.2s ease-in-out;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+    }
+    .btn-mounjax { background: linear-gradient(45deg, #ff416c, #ff4b2b); color: white; }
+    .btn-ozen { background: linear-gradient(45deg, #24c6dc, #514a9d); color: white; }
+    .btn-combo { background: linear-gradient(45deg, #00b09b, #96c93d); color: white; }
+    footer {
+      margin-top: 25px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.6);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>💊 Escolha sua opção</h1>
+    <p>Clique abaixo e finalize sua compra com segurança 👇</p>
+
+    <a class="btn btn-mounjax" href="https://www.makepages.com.br/r/AXB25566895/?u=JQ82517" target="_blank" rel="noopener">🔥 Comprar somente o Mounjax</a>
+
+    <a class="btn btn-ozen" href="https://www.makepages.com.br/r/ABR25566807/?u=BP81053" target="_blank" rel="noopener">✨ Comprar somente o Ozenvitta</a>
+
+    <a class="btn btn-combo" href="https://app.monetizze.com.br/r/ABR25566807/?u=HM82783" target="_blank" rel="noopener">💥 Combo: Mounjax + Ozenvitta</a>
+
+    <footer>© 2025 - Página Oficial de Compras</footer>
+  </div>
+</body>
+</html>
